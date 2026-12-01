@@ -1,0 +1,150 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at top, #202b48, #0b1020 65%);
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    padding: 25px;
+    background: #151c2e;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+}
+
+.calculator-header {
+    margin-bottom: 25px;
+}
+
+.calculator-header h1 {
+    color: #8b9eff;
+    font-size: 22px;
+    letter-spacing: 5px;
+}
+
+.calculator-header p {
+    color: #7d8aa5;
+    font-size: 12px;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+.display {
+    width: 100%;
+    min-height: 110px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #0c1220;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.history {
+    min-height: 22px;
+    color: #74819c;
+    font-size: 14px;
+    margin-bottom: 8px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.current-display {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 600;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    height: 58px;
+    border: none;
+    border-radius: 13px;
+    background: #222c42;
+    color: #e8ecf5;
+    font-size: 19px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.btn:hover {
+    background: #303d57;
+}
+
+.btn:active {
+    transform: scale(0.94);
+}
+
+.utility {
+    background: #303a52;
+    color: #aebdff;
+}
+
+.operator {
+    background: #283652;
+    color: #8fa8ff;
+    font-size: 22px;
+}
+
+.equals {
+    background: linear-gradient(135deg, #667fff, #8b65f5);
+    color: white;
+    font-size: 24px;
+    box-shadow: 0 5px 15px rgba(102, 127, 255, 0.25);
+}
+
+.equals:hover {
+    background: linear-gradient(135deg, #7990ff, #9c7aff);
+}
+
+footer {
+    text-align: center;
+    color: #67738c;
+    font-size: 11px;
+    margin-top: 22px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 18px;
+    }
+
+    .buttons {
+        gap: 9px;
+    }
+
+    .btn {
+        height: 53px;
+    }
+
+    .current-display {
+        font-size: 28px;
+    }
+}
